@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@plugin "flowbite/plugin";
+
+.judul {
+  @apply text-lg text-[#EEC044] mb-4 font-[Covered_By_Your_Grace];
+}
+
+.judul1 {
+  @apply text-5xl font-extrabold font-[Manrope] mb-6;
+}
+
+.isi {
+  @apply text-base font-medium text-[#878680] font-[Manrope];
+}
